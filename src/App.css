@@ -1,0 +1,15 @@
+@import url('../node_modules/bootstrap/dist/css/bootstrap.min.css');
+@import url('../node_modules/bootstrap-icons/font/bootstrap-icons.min.css');
+
+.logoadjustment {
+    width: 50px;
+
+}
+
+.hidden-vissble {
+    display: none;
+}
+
+nav:hover .hidden-vissble {
+    display: block;
+}
